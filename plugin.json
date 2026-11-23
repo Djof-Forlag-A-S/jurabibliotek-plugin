@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jurabibliotek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Brug Jurabibliotek, når du udarbejder eller gennemgår juridiske dokumenter via ChatGPT. ChatGPT stiller juridiske spørgsmål til Jurabibliotek via vores MCP-server og modtager tekster, som er forankrede i Jurabibliotek, og som har svar med links tilbage til Jurabibliotek, hvor du så eventuelt kan fortsætte din juridiske research. Jurisdiktion: Danmark.",
   "author": {
     "name": "Djøf Forlag",
