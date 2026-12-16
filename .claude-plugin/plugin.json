@@ -1,7 +1,7 @@
 {
   "name": "jurabibliotek",
   "displayName": "Jurabibliotek",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Brug Jurabibliotek, når du udarbejder eller gennemgår juridiske dokumenter via Claude. Claude stiller juridiske spørgsmål til Jurabibliotek via vores MCP-server og modtager tekster, som er forankrede i Jurabibliotek, og som har svar med links tilbage til Jurabibliotek, hvor du så eventuelt kan fortsætte din juridiske research. Jurisdiktion: Danmark.",
   "author": {
     "name": "Djøf Forlag",
@@ -20,5 +20,5 @@
   "license": "LicenseRef-Jurabibliotek-Terms",
   "privacyPolicyUrl": "https://www.jurabibliotek.dk/privatliv/",
   "termsOfServiceUrl": "https://www.jurabibliotek.dk/betingelser",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
